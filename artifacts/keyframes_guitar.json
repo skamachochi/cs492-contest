@@ -1,0 +1,81 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, blurry background, blank background, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts",
+  "defaults": {
+    "width": 1024,
+    "height": 1024,
+    "steps": 20,
+    "guidance": 7.0,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": 31,
+      "prompt": "wide concert stage, nubjuki mascot, small blue plush mascot wearing a white KAIST sweater, low angle wide shot, playing electric guitar at center stage, red and orange spotlights, light smoke, static camera",
+      "seed": 3101
+    },
+    {
+      "keyframe": 32,
+      "prompt": "close-up portrait on stage, nubjuki with white KAIST sweater and black sunglasses, strumming guitar, static camera, slow dolly-in, strong backlight and smoke, shallow depth of field",
+      "seed": 3201
+    },
+    {
+      "keyframe": 33,
+      "prompt": "medium shot, nubjuki in leather jacket and white KAIST sweater, red bandana, shredding electric guitar, sparks from strings, low angle, orange stage lights, static camera",
+      "seed": 3301,
+      "overrides": { "frames": 18, "guidance": 6.8 }
+    },
+    {
+      "keyframe": 34,
+      "prompt": "outdoor night rooftop concert, city skyline bokeh, nubjuki with guitar, cool blue and purple neon lights, gentle haze, static camera, medium-wide shot",
+      "seed": 3401,
+      "overrides": { "guidance": 6.7 }
+    },
+    {
+      "keyframe": 35,
+      "prompt": "festival daytime stage, nubjuki with guitar, bright sunlight, confetti in the air, crowd silhouettes, wide shot, camera locked off",
+      "seed": 3501,
+      "overrides": { "frames": 14 }
+    },
+    {
+      "keyframe": 36,
+      "prompt": "intimate acoustic session, warm studio lamps, nubjuki seated on stool playing acoustic guitar, close-up, static camera, shallow depth of field",
+      "seed": 3601,
+      "overrides": { "frames": 12, "guidance": 7.1 }
+    },
+    {
+      "keyframe": 37,
+      "prompt": "gritty alley performance at night, rain-slick pavement reflections, nubjuki with electric guitar, moody cyan and orange light, static camera, medium shot",
+      "seed": 3701
+    },
+    {
+      "keyframe": 38,
+      "prompt": "epic stadium stage, pyrotechnics behind nubjuki with guitar, wide hero shot, low angle, red and orange flames, static camera",
+      "seed": 3801,
+      "overrides": { "frames": 20, "guidance": 6.6 }
+    },
+    {
+      "keyframe": 39,
+      "prompt": "retro 80s synthwave stage, neon grid floor, magenta and blue lights, nubjuki with glowing electric guitar, medium-wide shot, static camera",
+      "seed": 3901
+    },
+    {
+      "keyframe": 40,
+      "prompt": "street busking at dawn, soft golden light, nubjuki with acoustic guitar, pedestrians blurred in background, static camera, medium shot",
+      "seed": 4001,
+      "overrides": { "frames": 14, "guidance": 7.0 }
+    },
+    {
+      "keyframe": 41,
+      "prompt": "studio session, close-up of nubjuki paws on guitar strings, shallow depth of field, warm desk lamp, static camera",
+      "seed": 4101,
+      "overrides": { "frames": 10, "guidance": 7.2 }
+    },
+    {
+      "keyframe": 42,
+      "prompt": "forest clearing at sunset, nubjuki with acoustic guitar, soft orange backlight, dust motes, static camera, medium-wide shot",
+      "seed": 4201,
+      "overrides": { "frames": 14, "guidance": 6.9 }
+    }
+  ]
+}
