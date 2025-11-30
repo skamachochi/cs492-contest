@@ -12,6 +12,8 @@ wheels/
 # Local data and artifacts
 artifacts/
 data/
+!data/nubjuki_train/
+!data/nubjuki_train/**
 logs/
 output/
 temp/
