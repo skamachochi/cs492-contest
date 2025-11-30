@@ -252,6 +252,8 @@ def generate_animation(
         print(
             f"✓ shot {idx:02d} ({spec.name}): {len(frames)} frames at {shot_width}x{shot_height}, steps={shot_steps}, guidance={shot_guidance}"
         )
+        if torch.cuda.is_available() and "cuda" in device:
+            torch.cuda.empty_cache()
 
     return written
 
