@@ -23,7 +23,7 @@
       "keyframe": 33,
       "prompt": "medium shot, nubjuki in leather jacket and white KAIST sweater, red bandana, shredding electric guitar, sparks from strings, low angle, orange stage lights, static camera",
       "seed": 3301,
-      "overrides": { "frames": 18, "guidance": 6.8 }
+      "overrides": { "frames": 16, "guidance": 6.8 }
     },
     {
       "keyframe": 34,
@@ -35,13 +35,13 @@
       "keyframe": 35,
       "prompt": "festival daytime stage, nubjuki with guitar, bright sunlight, confetti in the air, crowd silhouettes, wide shot, camera locked off",
       "seed": 3501,
-      "overrides": { "frames": 14 }
+      "overrides": { "frames": 16 }
     },
     {
       "keyframe": 36,
       "prompt": "intimate acoustic session, warm studio lamps, nubjuki seated on stool playing acoustic guitar, close-up, static camera, shallow depth of field",
       "seed": 3601,
-      "overrides": { "frames": 12, "guidance": 7.1 }
+      "overrides": { "frames": 16, "guidance": 7.1 }
     },
     {
       "keyframe": 37,
@@ -52,7 +52,7 @@
       "keyframe": 38,
       "prompt": "epic stadium stage, pyrotechnics behind nubjuki with guitar, wide hero shot, low angle, red and orange flames, static camera",
       "seed": 3801,
-      "overrides": { "frames": 20, "guidance": 6.6 }
+      "overrides": { "frames": 16, "guidance": 6.6 }
     },
     {
       "keyframe": 39,
@@ -63,19 +63,19 @@
       "keyframe": 40,
       "prompt": "street busking at dawn, soft golden light, nubjuki with acoustic guitar, pedestrians blurred in background, static camera, medium shot",
       "seed": 4001,
-      "overrides": { "frames": 14, "guidance": 7.0 }
+      "overrides": { "frames": 16, "guidance": 7.0 }
     },
     {
       "keyframe": 41,
       "prompt": "studio session, close-up of nubjuki paws on guitar strings, shallow depth of field, warm desk lamp, static camera",
       "seed": 4101,
-      "overrides": { "frames": 10, "guidance": 7.2 }
+      "overrides": { "frames": 16, "guidance": 7.2 }
     },
     {
       "keyframe": 42,
       "prompt": "forest clearing at sunset, nubjuki with acoustic guitar, soft orange backlight, dust motes, static camera, medium-wide shot",
       "seed": 4201,
-      "overrides": { "frames": 14, "guidance": 6.9 }
+      "overrides": { "frames": 16, "guidance": 6.9 }
     }
   ]
 }
