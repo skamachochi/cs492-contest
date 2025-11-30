@@ -3,7 +3,7 @@
 from pathlib import Path
 import argparse
 
-from . import augmentation, batch_generate, captions, generation
+from . import animate, augmentation, batch_generate, captions, generation
 from .paths import (
     DEFAULT_LORA_DIR,
     DEFAULT_SDXL_MODEL,
@@ -51,6 +51,43 @@ def _build_parser() -> argparse.ArgumentParser:
         func=lambda args: print(
             f"Image written to {generation.generate_image(prompt=args.prompt, negative_prompt=args.negative_prompt, model_path=args.model_path, lora_dir=args.lora_dir, weight_name=args.weight_name, output_path=args.output, num_inference_steps=args.steps, guidance_scale=args.guidance, width=args.width, height=args.height, seed=args.seed, device=args.device)}"
         ),
+    )
+
+    anim = sub.add_parser(
+        "animate",
+        help="Generate animated shots from keyframe prompts using AnimateDiff.",
+    )
+    anim.add_argument("--keyframes", type=Path, required=True)
+    anim.add_argument("--output-dir", type=Path, required=True)
+    anim.add_argument("--fps", type=int, default=8)
+    anim.add_argument("--frames-per-shot", type=int, default=16)
+    anim.add_argument("--width", type=int, default=1024)
+    anim.add_argument("--height", type=int, default=1024)
+    anim.add_argument("--steps", type=int, default=20)
+    anim.add_argument("--guidance", type=float, default=7.0)
+    anim.add_argument("--device", default="cuda")
+    anim.add_argument("--base-model", type=Path, default=DEFAULT_SDXL_MODEL)
+    anim.add_argument("--motion-adapter", default=animate.DEFAULT_MOTION_ADAPTER)
+    anim.add_argument("--lora-path", type=Path, default=None)
+    anim.add_argument("--lora-scale", type=float, default=0.8)
+    anim.add_argument("--no-video", action="store_true")
+    anim.set_defaults(
+        func=lambda args: animate.generate_animation(
+            keyframes_file=args.keyframes,
+            output_dir=args.output_dir,
+            fps=args.fps,
+            frames_per_shot=args.frames_per_shot,
+            width=args.width,
+            height=args.height,
+            steps=args.steps,
+            guidance=args.guidance,
+            device=args.device,
+            base_model=args.base_model,
+            motion_adapter=args.motion_adapter,
+            lora_path=args.lora_path,
+            lora_scale=args.lora_scale,
+            make_video=not args.no_video,
+        )
     )
 
     batch = sub.add_parser(

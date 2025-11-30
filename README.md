@@ -36,6 +36,22 @@ Generation
 - Example: `uv run visual-contest-generate --prompt "nubjuki mascot driving a red convertible on the coast"`
 - Batch keyframes: provide a JSON/JSONL file with objects `{ "keyframe": 0, "prompt": "...", "negative_prompt": "...", "seed": 42 }` and run `uv run visual-contest-batch --keyframes path/to/keyframes.json --output-dir artifacts/samples/keyframes`
 
+Animation (AnimateDiff)
+-----------------------
+- Uses AnimateDiff SDXL motion adapter + Nubjuki LoRA to generate short shots per keyframe.
+- Example:
+  ```
+  uv run visual-contest-animate \
+    --keyframes artifacts/keyframes.json \
+    --output-dir artifacts/output/anim/nubjuki_preview \
+    --fps 8 --frames-per-shot 16 \
+    --width 768 --height 768 \
+    --steps 20 --guidance 7.0 \
+    --motion-adapter guoyww/animatediff-motion-adapter-sdxl-beta \
+    --lora-scale 0.8
+  ```
+- Generates `shot_XX_<name>/frame_0000.png` stacks and, if ffmpeg is available, `anim.mp4` per shot. Honors per-keyframe overrides if present in the JSON (`overrides.frames`, `overrides.guidance`, `overrides.width`, `overrides.height`, `overrides.fps`, `overrides.steps`).
+
 Notes
 -----
 - Large assets (`data/`, `artifacts/`, `temp/`, generated media) are ignored by git to keep handoffs small.
