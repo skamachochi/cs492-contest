@@ -41,6 +41,7 @@ visual-contest = "visual_contest.__main__:main"
 visual-contest-augment = "visual_contest.augmentation:cli"
 visual-contest-captions = "visual_contest.captions:cli"
 visual-contest-generate = "visual_contest.generation:cli"
+visual-contest-batch = "visual_contest.batch_generate:cli"
 
 [tool.uv.sources]
 library = { path = "sd-scripts", editable = true }

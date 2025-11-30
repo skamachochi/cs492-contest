@@ -23,6 +23,29 @@ DEFAULT_PROMPT = (
 DEFAULT_NEGATIVE_PROMPT = "low quality, blurry, distorted, deformed, blurry background, blank background"
 
 
+def create_pipeline(
+    model_path: Path | str = DEFAULT_SDXL_MODEL,
+    lora_dir: Path | str = DEFAULT_LORA_DIR,
+    weight_name: Optional[str] = None,
+    device: str = "cuda",
+) -> DiffusionPipeline:
+    """Load the SDXL pipeline with LoRA weights once so it can be reused."""
+    model_path = Path(model_path)
+    lora_dir = Path(lora_dir)
+
+    pipe = DiffusionPipeline.from_pretrained(
+        model_path,
+        torch_dtype=torch.float16,
+        variant="fp16",
+        use_safetensors=True,
+    )
+    pipe = pipe.to(device)
+
+    weight_name = weight_name or DEFAULT_LORA_WEIGHTS.name
+    pipe.load_lora_weights(str(lora_dir), weight_name=weight_name)
+    return pipe
+
+
 def generate_image(
     prompt: str = DEFAULT_PROMPT,
     negative_prompt: str = DEFAULT_NEGATIVE_PROMPT,
@@ -36,25 +59,20 @@ def generate_image(
     height: int = 1024,
     seed: int = 42,
     device: str = "cuda",
+    pipeline: DiffusionPipeline | None = None,
 ) -> Path:
     """Generate an image using a LoRA fine-tuned SDXL model."""
     ensure_artifact_dirs()
 
-    model_path = Path(model_path)
-    lora_dir = Path(lora_dir)
     output_path = Path(output_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
-    pipe = DiffusionPipeline.from_pretrained(
-        model_path,
-        torch_dtype=torch.float16,
-        variant="fp16",
-        use_safetensors=True,
+    pipe = pipeline or create_pipeline(
+        model_path=model_path,
+        lora_dir=lora_dir,
+        weight_name=weight_name,
+        device=device,
     )
-    pipe = pipe.to(device)
-
-    weight_name = weight_name or DEFAULT_LORA_WEIGHTS.name
-    pipe.load_lora_weights(str(lora_dir), weight_name=weight_name)
 
     generator = torch.Generator(device=device).manual_seed(seed)
     image = pipe(

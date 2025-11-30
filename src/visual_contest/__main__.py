@@ -3,7 +3,7 @@
 from pathlib import Path
 import argparse
 
-from . import augmentation, captions, generation
+from . import augmentation, batch_generate, captions, generation
 from .paths import (
     DEFAULT_LORA_DIR,
     DEFAULT_SDXL_MODEL,
@@ -51,6 +51,40 @@ def _build_parser() -> argparse.ArgumentParser:
         func=lambda args: print(
             f"Image written to {generation.generate_image(prompt=args.prompt, negative_prompt=args.negative_prompt, model_path=args.model_path, lora_dir=args.lora_dir, weight_name=args.weight_name, output_path=args.output, num_inference_steps=args.steps, guidance_scale=args.guidance, width=args.width, height=args.height, seed=args.seed, device=args.device)}"
         ),
+    )
+
+    batch = sub.add_parser(
+        "batch",
+        help="Generate a sequence of keyframes from a JSON/JSONL file.",
+    )
+    batch.add_argument("--keyframes", type=Path, required=True, help="Path to keyframe spec file.")
+    batch.add_argument(
+        "--output-dir",
+        type=Path,
+        required=True,
+        help="Directory to write keyframe_XX.png files.",
+    )
+    batch.add_argument("--model-path", type=Path, default=DEFAULT_SDXL_MODEL)
+    batch.add_argument("--lora-dir", type=Path, default=DEFAULT_LORA_DIR)
+    batch.add_argument("--weight-name", default=None)
+    batch.add_argument("--steps", type=int, default=50)
+    batch.add_argument("--guidance", type=float, default=7.5)
+    batch.add_argument("--width", type=int, default=1024)
+    batch.add_argument("--height", type=int, default=1024)
+    batch.add_argument("--device", default="cuda")
+    batch.set_defaults(
+        func=lambda args: batch_generate.generate_keyframes(
+            keyframes_file=args.keyframes,
+            output_dir=args.output_dir,
+            model_path=args.model_path,
+            lora_dir=args.lora_dir,
+            weight_name=args.weight_name,
+            num_inference_steps=args.steps,
+            guidance_scale=args.guidance,
+            width=args.width,
+            height=args.height,
+            device=args.device,
+        )
     )
 
     return parser

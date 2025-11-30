@@ -34,6 +34,7 @@ Generation
 ----------
 - Default settings live in `visual_contest/generation.py`; outputs land in `artifacts/samples/` by default.
 - Example: `uv run visual-contest-generate --prompt "nubjuki mascot driving a red convertible on the coast"`
+- Batch keyframes: provide a JSON/JSONL file with objects `{ "keyframe": 0, "prompt": "...", "negative_prompt": "...", "seed": 42 }` and run `uv run visual-contest-batch --keyframes path/to/keyframes.json --output-dir artifacts/samples/keyframes`
 
 Notes
 -----
