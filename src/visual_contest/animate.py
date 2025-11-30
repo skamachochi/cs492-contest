@@ -112,6 +112,8 @@ def build_pipeline(
 ) -> AnimateDiffSDXLPipeline:
     """Load SDXL base + AnimateDiff motion adapter + Nubjuki LoRA."""
     lora_path = lora_path or DEFAULT_LORA_WEIGHTS
+    base_model_str = str(base_model_path)
+    motion_adapter_id = str(motion_adapter_id)
     torch_dtype = torch.float16 if ("cuda" in device or "mps" in device) else torch.float32
 
     adapter = MotionAdapter.from_pretrained(
@@ -120,7 +122,7 @@ def build_pipeline(
     )
 
     scheduler = DDIMScheduler.from_pretrained(
-        base_model_path,
+        base_model_str,
         subfolder="scheduler",
         clip_sample=False,
         timestep_spacing="linspace",
@@ -129,7 +131,7 @@ def build_pipeline(
     )
 
     pipe = AnimateDiffSDXLPipeline.from_pretrained(
-        base_model_path,
+        base_model_str,
         motion_adapter=adapter,
         scheduler=scheduler,
         torch_dtype=torch_dtype,
