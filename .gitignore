@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local data and artifacts
+artifacts/
+data/
+logs/
+output/
+temp/
+
+# Generated media
+generated_*.png
+*.mp4
+*.mov
+*.avi
+
+# OS cruft
+.DS_Store

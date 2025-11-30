@@ -1,0 +1,85 @@
+# SDXL LoRA Training Configuration for Nubjuki Mascot
+
+[model_arguments]
+# Use locally cached full precision SDXL model
+pretrained_model_name_or_path = "/home/al/.cache/huggingface/hub/models--stabilityai--stable-diffusion-xl-base-1.0/snapshots/462165984030d82259a11f4367a4eed129e94a7b"
+
+[dataset_arguments]
+# Dataset configuration (using augmented backgrounds)
+train_data_dir = "data/nubjuki_train_augmented"
+resolution = "1024,1024"  # SDXL native resolution
+batch_size = 1
+caption_extension = ".txt"  # Use .txt files for captions
+# If you have more VRAM, you can increase batch_size
+
+# Bucketing for variable image sizes
+enable_bucket = true
+min_bucket_reso = 256
+max_bucket_reso = 2048
+bucket_reso_steps = 64
+
+# Data augmentation to prevent overfitting
+flip_aug = true  # Horizontal flips
+color_aug = true  # Slight color variations
+
+[training_arguments]
+# Output settings
+output_dir = "artifacts/output/nubjuki_lora"
+output_name = "nubjuki_lora"
+save_model_as = "safetensors"
+
+# Training duration
+# max_train_epochs = 10  # Commented out in favor of max_train_steps
+max_train_steps = 650  # Reduced steps to prevent overfitting
+
+# Save checkpoints
+save_every_n_epochs = 2
+save_precision = "fp16"
+
+# Learning rate
+learning_rate = 5e-5  # Lower learning rate to prevent overfitting
+lr_scheduler = "constant_with_warmup"
+lr_warmup_steps = 100
+
+# Optimizer
+optimizer_type = "AdamW8bit"  # Memory efficient optimizer
+
+# Mixed precision training
+mixed_precision = "fp16"
+full_fp16 = false
+no_half_vae = true  # Use float32 VAE to avoid NaN issues
+
+# Gradient settings
+gradient_checkpointing = true
+gradient_accumulation_steps = 1
+
+# Memory optimization
+xformers = false  # xformers not installed, using sdpa instead
+cache_latents = false  # Disabled to allow color_aug and flip_aug
+cache_latents_to_disk = false
+
+# Logging
+logging_dir = "artifacts/logs"
+log_with = "tensorboard"
+log_prefix = "nubjuki"
+
+[network_arguments]
+# LoRA specific settings
+network_module = "networks.lora"
+network_dim = 16  # Lower rank to prevent overfitting
+network_alpha = 16  # LoRA alpha
+network_dropout = 0.2  # Add dropout for regularization
+network_train_unet_only = false  # Train both UNet and text encoder
+network_train_text_encoder_only = false
+
+# Target modules for LoRA
+# sd-scripts handles this automatically for SDXL
+
+[sample_prompt_arguments]
+# Generate sample images during training
+sample_every_n_epochs = 2
+sample_sampler = "euler_a"
+sample_prompts = "config/sample_prompts.txt"
+
+[optimizer_arguments]
+# Additional optimizer settings if needed

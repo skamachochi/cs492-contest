@@ -1,0 +1,6 @@
+# Sample prompts for generating images during training
+# One prompt per line
+
+nubjuki_mascot, wearing white shirt, standing pose, indoor lighting --n low quality, blurry --w 1024 --h 1024 --s 28
+nubjuki_mascot, white shirt, happy expression, bright lighting --n low quality, blurry --w 1024 --h 1024 --s 28
+nubjuki_mascot character, simple background --n low quality, blurry, complex background --w 1024 --h 1024 --s 28
