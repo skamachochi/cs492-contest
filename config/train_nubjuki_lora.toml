@@ -1,8 +1,8 @@
 # SDXL LoRA Training Configuration for Nubjuki Mascot
 
 [model_arguments]
-# Use locally cached full precision SDXL model
-pretrained_model_name_or_path = "/home/al/.cache/huggingface/hub/models--stabilityai--stable-diffusion-xl-base-1.0/snapshots/462165984030d82259a11f4367a4eed129e94a7b"
+# SDXL base model (Hugging Face repo or local path)
+pretrained_model_name_or_path = "stabilityai/stable-diffusion-xl-base-1.0"
 
 [dataset_arguments]
 # Dataset configuration (using augmented backgrounds)

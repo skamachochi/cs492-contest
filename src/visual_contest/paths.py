@@ -1,5 +1,6 @@
 """Common project paths used across scripts and CLIs."""
 
+import os
 from pathlib import Path
 
 
@@ -15,13 +16,8 @@ SAMPLES_DIR = ARTIFACTS_DIR / "samples"
 DEFAULT_LORA_DIR = OUTPUT_DIR / "nubjuki_lora"
 DEFAULT_LORA_WEIGHTS = DEFAULT_LORA_DIR / "nubjuki_lora.safetensors"
 
-# Default model cache location (matches training config)
-DEFAULT_SDXL_MODEL = (
-    Path("/home/al/.cache/huggingface/hub")
-    / "models--stabilityai--stable-diffusion-xl-base-1.0"
-    / "snapshots"
-    / "462165984030d82259a11f4367a4eed129e94a7b"
-)
+# Default model path or repo; can be overridden with SDXL_MODEL_PATH env.
+DEFAULT_SDXL_MODEL = os.getenv("SDXL_MODEL_PATH", "stabilityai/stable-diffusion-xl-base-1.0")
 
 
 def ensure_artifact_dirs() -> None:

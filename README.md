@@ -55,5 +55,5 @@ Animation (AnimateDiff)
 Notes
 -----
 - Large assets (`data/`, `artifacts/`, `temp/`, generated media) are ignored by git to keep handoffs small.
-- The base SDXL path in `visual_contest/paths.py` matches the locally cached model; adjust if your cache differs.
+- The base SDXL model defaults to `stabilityai/stable-diffusion-xl-base-1.0`; override via `SDXL_MODEL_PATH` env if you have a local path/cache.
 - Use the CLIs (`uv run visual-contest-augment`, etc.) instead of `python -m src...`; the package name is `visual_contest`.

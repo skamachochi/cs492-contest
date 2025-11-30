@@ -10,7 +10,7 @@ Context
   - `artifacts/` (gitignored outputs/logs/samples/keyframes)
   - `sd-scripts/` vendored; installed editable via uv.
 - Entry points (`pyproject.toml`): `visual-contest-{augment,captions,generate,batch}` plus `scripts/train.sh`.
-- Base SDXL path assumed cached at `/home/al/.cache/huggingface/hub/models--stabilityai--stable-diffusion-xl-base-1.0/snapshots/462165984030d82259a11f4367a4eed129e94a7b`. LoRA weights expected at `artifacts/output/nubjuki_lora/nubjuki_lora.safetensors`.
+- Base SDXL defaults to `stabilityai/stable-diffusion-xl-base-1.0` (override with `SDXL_MODEL_PATH` if using a local cache). LoRA weights expected at `artifacts/output/nubjuki_lora/nubjuki_lora.safetensors`.
 
 Keyframes
 ---------
