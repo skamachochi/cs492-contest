@@ -1,0 +1,58 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, color shifts, pink mascot, purple mascot",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.3,
+    "frames": 22,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "07a_hellfire_wide",
+      "prompt": "wide shot red convertible on cracked desert highway at night, glowing orange lava visible through road cracks, ominous red sky, distant flames on horizon, nubjuki mascot visible driving, apocalyptic atmosphere, dramatic lighting, hellfire aesthetic, tracking camera following car",
+      "seed": 8001,
+      "overrides": {
+        "guidance": 6.2,
+        "frames": 22
+      }
+    },
+    {
+      "keyframe": "07b_lava_highway",
+      "prompt": "red convertible driving on cracked highway at night, orange lava glowing through pavement cracks, red ominous sky, fire on distant horizon, nubjuki mascot in car, apocalyptic hellfire scene, wide angle shot, dramatic red orange lighting, steady camera tracking",
+      "seed": 8002,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 22
+      }
+    },
+    {
+      "keyframe": "07c_hell_road",
+      "prompt": "wide angle cracked desert highway night scene, vintage red convertible driving forward, glowing lava through road cracks, red sky with distant flames, nubjuki mascot driving unfazed, hellfire atmosphere, apocalyptic lighting, tracking shot following vehicle",
+      "seed": 8003,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "07d_apocalypse_drive",
+      "prompt": "red convertible on broken highway at night, orange lava visible in road cracks, ominous red sky, flames on horizon, blue nubjuki mascot driving, apocalyptic hellfire aesthetic, wide shot, dramatic red orange glow, steady tracking camera",
+      "seed": 8004,
+      "overrides": {
+        "guidance": 6.1,
+        "frames": 24
+      }
+    },
+    {
+      "keyframe": "07e_centerpiece",
+      "prompt": "iconic wide shot convertible on hell highway at night, cracked pavement with glowing orange lava, red apocalyptic sky, distant fire, nubjuki mascot visible in car, hellfire aesthetic, dramatic lighting red and orange, tracking camera with vehicle, cinematic",
+      "seed": 8005,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 22
+      }
+    }
+  ]
+}

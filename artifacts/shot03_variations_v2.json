@@ -1,0 +1,58 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, color shifts, red mascot, pink mascot, purple mascot, dancing, jumping, moving around, swaying, bouncing",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.3,
+    "frames": 20,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "03f_static_wide",
+      "prompt": "medium-wide shot concert stage, nubjuki mascot standing still at vintage microphone stand, blue plush mascot in white KAIST sweater, static pose singing, dramatic red orange backlighting, smoke haze, rock concert setting, locked camera no movement, stable composition",
+      "seed": 4006,
+      "overrides": {
+        "guidance": 6.2,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "03g_static_medium",
+      "prompt": "medium shot nubjuki mascot at microphone stand on stage, blue mascot standing still singing, vintage microphone visible, red and orange stage lights behind, smoke atmosphere, static locked camera, no dancing, stable performance, consistent blue color",
+      "seed": 4007,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "03h_style_3d",
+      "prompt": "nubjuki mascot standing at microphone on concert stage, blue plush mascot in static pose, vintage mic stand visible, dramatic stage lighting red orange, smoke effects, rock performance, stable locked camera, no movement, consistent character",
+      "seed": 4008,
+      "overrides": {
+        "guidance": 6.1,
+        "frames": 22
+      }
+    },
+    {
+      "keyframe": "03i_simple_wide",
+      "prompt": "wide shot concert stage, single nubjuki mascot at microphone stand center, blue mascot standing still performing, red orange backlighting, heavy smoke, static camera locked off, stable composition, no dancing",
+      "seed": 4009,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "03j_mic_focus",
+      "prompt": "nubjuki mascot with vintage microphone stand on stage, blue plush mascot standing in place singing, microphone prominent in frame, red and orange stage lights, smoke haze background, static locked camera, stable performance, no movement",
+      "seed": 4010,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 20
+      }
+    }
+  ]
+}

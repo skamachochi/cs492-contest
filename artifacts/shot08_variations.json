@@ -1,0 +1,58 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, color shifts, red mascot, pink mascot, purple mascot, dancing, jumping, excessive movement",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.3,
+    "frames": 20,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "08a_studio_band",
+      "prompt": "medium-wide shot rehearsal studio, four nubjuki mascots as rock band, blue plush mascots in band formation, warm intimate lighting, studio lamps, instruments visible, locked camera, rock band energy, stable composition",
+      "seed": 9001,
+      "overrides": {
+        "guidance": 6.2,
+        "frames": 22
+      }
+    },
+    {
+      "keyframe": "08b_rehearsal",
+      "prompt": "nubjuki mascot band in rehearsal space, four blue mascots as rock group, warm studio lighting, equipment visible, medium-wide shot, static camera, intimate performance space, consistent characters",
+      "seed": 9002,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "08c_studio_wide",
+      "prompt": "wide shot studio space with nubjuki rock band, four nubjuki mascots in formation, blue plush band members, warm lamps and lighting, rehearsal atmosphere, static locked camera, stable composition",
+      "seed": 9003,
+      "overrides": {
+        "guidance": 6.1,
+        "frames": 22
+      }
+    },
+    {
+      "keyframe": "08d_band_simple",
+      "prompt": "nubjuki mascot rock band in studio, four blue mascots together, warm lighting, rehearsal space, medium-wide angle, static camera, rock band setup, consistent blue color",
+      "seed": 9004,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "08e_practice_space",
+      "prompt": "rehearsal room with nubjuki band, four nubjuki mascots performing together, blue plush rock group, warm studio lights, intimate space, locked camera, rock energy, stable characters",
+      "seed": 9005,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 22
+      }
+    }
+  ]
+}

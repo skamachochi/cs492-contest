@@ -1,0 +1,58 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, color shifts, red mascot, pink mascot, purple mascot",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.3,
+    "frames": 18,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "02f_medium_wide",
+      "prompt": "medium-wide shot red convertible interior, desert highway golden hour, single blue nubjuki mascot driving, consistent blue color, paws on steering wheel, warm sunset light, highway motion blur, camera locked to car interior, stable composition",
+      "seed": 3006,
+      "overrides": {
+        "guidance": 6.2,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "02g_medium_wide",
+      "prompt": "red convertible interior medium-wide angle, nubjuki mascot at wheel, blue plush mascot driving on desert highway, golden hour warm light, stable blue color, motion blur background, camera fixed to dashboard, freedom vibe, consistent character",
+      "seed": 3007,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "02h_simple",
+      "prompt": "nubjuki mascot driving red convertible on desert highway, golden hour sunset, blue mascot at steering wheel, warm orange light, open road ahead, camera from passenger side, stable shot, livin easy",
+      "seed": 3008,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "02i_side_profile",
+      "prompt": "side profile shot inside convertible, nubjuki mascot driving, blue plush mascot with paws on wheel, desert highway golden hour, warm sunset glow, wind effect, motion blur background, stable locked camera, consistent blue color",
+      "seed": 3009,
+      "overrides": {
+        "guidance": 6.1,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "02j_dashboard",
+      "prompt": "dashboard camera angle red convertible, nubjuki mascot visible driving, blue mascot behind steering wheel, golden hour desert highway, warm lighting, motion blur sides, static locked camera, stable composition, freedom",
+      "seed": 3010,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    }
+  ]
+}

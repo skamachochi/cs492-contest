@@ -11,7 +11,7 @@
   "keyframes": [
     {
       "keyframe": 1,
-      "prompt": "wide concert stage at night, single dramatic spotlight from above, nubjuki mascot, small blue plush mascot wearing a white KAIST sweater, standing alone center stage, static camera, low angle wide shot, soft shadows, dust particles in light beam, cinematic lighting, moody atmosphere, anticipation",
+      "prompt": "wide concert stage at night, dramatic spotlight from above, nubjuki in KAIST sweater standing center stage, static camera low angle, soft shadows, dust particles, cinematic moody lighting",
       "seed": 101,
       "overrides": {
         "frames": 16,
@@ -20,7 +20,7 @@
     },
     {
       "keyframe": 5,
-      "prompt": "wide concert stage at night, four nubjuki mascots performing as a rock band, small blue plush mascots wearing white KAIST sweaters with rock accessories, center at microphone with sunglasses and leather jacket, left electric guitar with red bandana, right bass, back drums, static camera, low angle wide shot, synchronized red and orange spotlights, smoke haze, high energy rock concert atmosphere",
+      "prompt": "wide concert stage at night, four nubjuki in KAIST sweaters as rock band, center singer with sunglasses and leather jacket, left guitarist with bandana, right bassist, back drummer, static low angle camera, red orange spotlights, smoke",
       "seed": 105,
       "overrides": {
         "frames": 20,
@@ -29,7 +29,7 @@
     },
     {
       "keyframe": 7,
-      "prompt": "interior of vintage red convertible on desert highway at golden hour, camera locked to car interior, high shutter speed, background motion blur, nubjuki mascot, small blue plush mascot wearing a white KAIST sweater, wearing aviator sunglasses and a red scarf blowing in the wind, paws on steering wheel, warm orange light, road trip vibe, cinematic",
+      "prompt": "interior vintage red convertible on desert highway golden hour, camera locked to car, motion blur background, nubjuki in KAIST sweater with aviator sunglasses and red scarf, paws on wheel, warm orange light, cinematic road trip",
       "seed": 107,
       "overrides": {
         "frames": 16,
@@ -38,7 +38,7 @@
     },
     {
       "keyframe": 10,
-      "prompt": "tracking shot from front-left of a vintage red convertible on cracked desert highway at night, glowing orange lava visible through road cracks, ominous red sky, distant flames on horizon, nubjuki mascot, small blue plush mascot wearing a white KAIST sweater, wearing sunglasses, driving confidently with unfazed expression, steady gimbal camera, dramatic apocalyptic lighting, hellfire aesthetic",
+      "prompt": "tracking shot front-left red convertible on cracked desert highway at night, glowing lava through cracks, red sky, flames on horizon, nubjuki in KAIST sweater with sunglasses driving, unfazed expression, steady camera, apocalyptic hellfire lighting",
       "seed": 110,
       "overrides": {
         "frames": 20,
@@ -47,7 +47,7 @@
     },
     {
       "keyframe": 14,
-      "prompt": "static camera close-up portrait on concert stage, nubjuki mascot, small blue plush mascot wearing a white KAIST sweater, black sunglasses and leather jacket, singing into a vintage microphone, mouth open, passionate expression, slow dolly-in, dramatic red and orange backlight, lens flare, light smoke, rock concert atmosphere, high contrast lighting, shallow depth of field",
+      "prompt": "static close-up portrait concert stage, nubjuki in KAIST sweater black sunglasses leather jacket, singing into vintage microphone, mouth open, passionate, slow dolly-in, red orange backlight, lens flare, smoke, high contrast",
       "seed": 114,
       "overrides": {
         "frames": 12,
@@ -56,7 +56,7 @@
     },
     {
       "keyframe": 15,
-      "prompt": "low angle medium shot on concert stage, nubjuki mascot, small blue plush mascot wearing a white KAIST sweater, wearing a red bandana, shredding electric guitar, dynamic pose, sparks flying from guitar strings, static camera, stage smoke, orange and red lights, rock star energy, cinematic action shot",
+      "prompt": "low angle medium shot concert stage, nubjuki in KAIST sweater red bandana, shredding electric guitar, dynamic pose, sparks from strings, static camera, stage smoke, orange red lights, rock star energy, cinematic",
       "seed": 115,
       "overrides": {
         "frames": 18,
@@ -65,7 +65,7 @@
     },
     {
       "keyframe": 22,
-      "prompt": "locked-off tripod shot of peaceful KAIST university campus at dawn, soft morning light, nubjuki mascot, small blue plush mascot wearing a white KAIST sweater, sitting peacefully on a wooden bench, serene expression, gentle sunlight, cherry blossom petals falling slowly, calm atmosphere, shallow depth of field, quiet contemplative moment",
+      "prompt": "locked-off shot peaceful KAIST campus at dawn, soft morning light, nubjuki in KAIST sweater sitting on wooden bench, serene expression, gentle sunlight, cherry blossom petals falling, calm atmosphere, shallow depth of field",
       "seed": 122,
       "overrides": {
         "frames": 14,

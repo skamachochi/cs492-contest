@@ -1,0 +1,58 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, color shifts, red mascot, pink mascot, purple mascot, dancing, jumping, moving around",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.3,
+    "frames": 20,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "10a_cliff_wide",
+      "prompt": "wide shot red convertible parked on cliff edge at sunset, burning landscape below, nubjuki mascot visible standing near car, golden and orange hellfire glow, dramatic sky, epic hero shot, static locked camera, triumphant atmosphere",
+      "seed": 10001,
+      "overrides": {
+        "guidance": 6.2,
+        "frames": 22
+      }
+    },
+    {
+      "keyframe": "10b_cliff_simple",
+      "prompt": "convertible on cliff overlooking burning desert at sunset, nubjuki mascot at vehicle, red and orange sky glow, epic landscape, wide angle shot, static camera, arrival moment, cinematic",
+      "seed": 10002,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "10c_sunset_cliff",
+      "prompt": "red convertible parked on desert cliff edge, burning landscape vista, sunset hellfire glow, nubjuki mascot near car, dramatic orange and red sky, wide shot, static locked camera, triumphant ending",
+      "seed": 10003,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 22
+      }
+    },
+    {
+      "keyframe": "10d_hero_wide",
+      "prompt": "epic wide shot cliff edge with convertible, nubjuki mascot standing by vehicle, burning desert below, orange sunset glow, red sky, cinematic hero moment, static camera, defiant pose, promised land arrival",
+      "seed": 10004,
+      "overrides": {
+        "guidance": 6.1,
+        "frames": 24
+      }
+    },
+    {
+      "keyframe": "10e_landscape_focus",
+      "prompt": "convertible on cliff overlooking burning landscape, dramatic sunset sky orange and red, nubjuki mascot visible with car, wide cinematic shot, static locked camera, epic finale atmosphere, hellfire horizon",
+      "seed": 10005,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 22
+      }
+    }
+  ]
+}

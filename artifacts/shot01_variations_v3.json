@@ -1,0 +1,58 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.5,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "01b_refined",
+      "prompt": "nubjuki mascot rock band on dark concert stage, stable composition, wide shot formation, lead singer nubjuki mascot center with guitar, bassist nubjuki mascot stage left, guitarist nubjuki mascot stage right, drummer nubjuki mascot elevated back, consistent blue plush appearance, red and orange spotlights, smoke haze, low angle, static locked camera",
+      "seed": 2001,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 16
+      }
+    },
+    {
+      "keyframe": "01b_refined2",
+      "prompt": "nubjuki mascot rock band on dark concert stage, wide shot formation, lead singer nubjuki mascot center with guitar, bassist nubjuki mascot stage left, guitarist nubjuki mascot stage right, drummer nubjuki mascot elevated back, red and orange spotlights, smoke haze, low angle, cinematic, locked camera no movement",
+      "seed": 2002,
+      "overrides": {
+        "guidance": 6.0,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "01f_refined",
+      "prompt": "four nubjuki mascots performing on concert stage, stable locked composition, blue plush mascots in rock band formation, center nubjuki mascot with microphone remains visible, left and right nubjuki mascots with guitars, back nubjuki mascot on drums, dramatic spotlights, thick smoke, wide low angle, static camera, consistent characters",
+      "seed": 2003,
+      "overrides": {
+        "guidance": 6.2,
+        "frames": 16
+      }
+    },
+    {
+      "keyframe": "01_simple_single",
+      "prompt": "single nubjuki mascot on dark concert stage, blue plush mascot standing at microphone with electric guitar, dramatic spotlight from above, smoke haze, wide low angle shot, static camera, rock concert atmosphere",
+      "seed": 2004,
+      "overrides": {
+        "guidance": 6.8,
+        "frames": 16
+      }
+    },
+    {
+      "keyframe": "01_simple_duo",
+      "prompt": "two nubjuki mascots on dark concert stage, blue plush mascots as rock duo, one with microphone and guitar center, one with bass guitar stage left, red and orange spotlights, smoke, wide low angle, static camera, stable composition",
+      "seed": 2005,
+      "overrides": {
+        "guidance": 6.5,
+        "frames": 16
+      }
+    }
+  ]
+}

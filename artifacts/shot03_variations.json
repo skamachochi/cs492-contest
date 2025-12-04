@@ -1,0 +1,58 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, color shifts, red mascot, pink mascot, purple mascot",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.4,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "03a_medium_closeup",
+      "prompt": "medium close-up nubjuki mascot on concert stage, blue plush mascot singing into vintage microphone, dramatic red and orange backlight, lens flare, smoke in background, rock concert atmosphere, static camera, passionate performance, consistent blue color",
+      "seed": 4001,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 16
+      }
+    },
+    {
+      "keyframe": "03b_medium",
+      "prompt": "medium shot concert stage, nubjuki mascot at vintage microphone singing, blue mascot performer, red orange stage lighting from behind, smoke haze, rock atmosphere, static locked camera, stable composition, high contrast",
+      "seed": 4002,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "03c_simple",
+      "prompt": "nubjuki mascot singing on stage, blue plush mascot at microphone, dramatic spotlight, red and orange backlighting, smoke effects, concert stage, static camera, rock performance",
+      "seed": 4003,
+      "overrides": {
+        "guidance": 6.5,
+        "frames": 16
+      }
+    },
+    {
+      "keyframe": "03d_portrait",
+      "prompt": "portrait shot nubjuki mascot performing, blue mascot with vintage microphone, passionate singing, red orange stage lights, lens flare effect, smoke atmosphere, concert setting, locked camera, stable blue color",
+      "seed": 4004,
+      "overrides": {
+        "guidance": 6.2,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "03e_medium_wide",
+      "prompt": "medium-wide shot concert stage, single nubjuki mascot singing into microphone, blue plush performer, dramatic backlighting red and orange, heavy smoke, rock concert vibe, static camera, consistent character",
+      "seed": 4005,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    }
+  ]
+}

@@ -10,7 +10,8 @@ wheels/
 .venv
 
 # Local data and artifacts
-artifacts/
+artifacts/*
+!artifacts/*.json
 data/
 !data/nubjuki_train/
 !data/nubjuki_train/**

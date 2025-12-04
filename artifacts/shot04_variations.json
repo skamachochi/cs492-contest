@@ -1,0 +1,58 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, morphing, changing colors, flickering, unstable, warping, animals, mascots, characters",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.3,
+    "frames": 20,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "04a_pov_endless",
+      "prompt": "POV from moving car on endless desert highway, straight road stretching to horizon, vanishing point perspective, golden hour sunset light, motion blur on sides, empty highway, open road ahead, cinematic travel shot, locked camera to vehicle",
+      "seed": 5001,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "04b_pov_day",
+      "prompt": "first person view from convertible driving on desert highway, infinite straight road to horizon, bright daylight, clear sky, motion blur edges, empty road, vanishing point, camera locked to car, steady forward motion",
+      "seed": 5002,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 22
+      }
+    },
+    {
+      "keyframe": "04c_pov_sunset",
+      "prompt": "POV shot from moving vehicle on desert highway at sunset, endless road ahead, warm orange light, horizon vanishing point, motion blur on road sides, empty highway stretching forever, locked camera, cinematic",
+      "seed": 5003,
+      "overrides": {
+        "guidance": 6.2,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "04d_pov_simple",
+      "prompt": "view from car driving on straight desert highway, road extending to distant horizon, motion blur, empty highway, open landscape, forward perspective, locked camera to vehicle, steady shot",
+      "seed": 5004,
+      "overrides": {
+        "guidance": 6.5,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "04e_pov_atmospheric",
+      "prompt": "POV driving shot endless desert highway, straight road to vanishing point, heat shimmer effect, golden light, motion blur sides, empty road ahead, cinematic perspective, locked camera, one way journey",
+      "seed": 5005,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 20
+      }
+    }
+  ]
+}

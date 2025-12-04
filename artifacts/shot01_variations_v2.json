@@ -1,0 +1,53 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 7.0,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "01a_original",
+      "prompt": "wide concert stage at night, four nubjuki mascots as rock band, center nubjuki with microphone and guitar, left nubjuki on bass, right nubjuki on guitar, back nubjuki on drums, dramatic white spotlights from above, heavy smoke, low angle wide shot, static camera, moody anticipation",
+      "seed": 1001,
+      "overrides": {
+        "guidance": 7.0
+      }
+    },
+    {
+      "keyframe": "01b_fixed",
+      "prompt": "nubjuki mascot rock band on dark concert stage, wide shot formation, lead singer nubjuki mascot center with guitar, bassist nubjuki mascot stage left, guitarist nubjuki mascot stage right, drummer nubjuki mascot elevated back, red and orange spotlights, smoke haze, low angle, cinematic",
+      "seed": 1002,
+      "overrides": {
+        "guidance": 7.2
+      }
+    },
+    {
+      "keyframe": "01d_fixed",
+      "prompt": "nubjuki mascots as rock band on wide stage, lead nubjuki mascot at microphone with electric guitar, two nubjuki mascot guitarists left and right, drummer nubjuki mascot in back, spotlights cutting through smoke, low angle, high contrast dramatic lighting, anticipation energy",
+      "seed": 1004,
+      "overrides": {
+        "guidance": 7.2
+      }
+    },
+    {
+      "keyframe": "01e_new",
+      "prompt": "four nubjuki mascots performing on concert stage, blue plush mascots in rock band setup, center nubjuki mascot singing with guitar, left nubjuki mascot on bass guitar, right nubjuki mascot on electric guitar, back nubjuki mascot on drums, orange and red stage lights, heavy smoke, wide low angle, static camera",
+      "seed": 1005,
+      "overrides": {
+        "guidance": 7.0
+      }
+    },
+    {
+      "keyframe": "01f_new",
+      "prompt": "concert stage wide shot, nubjuki mascot band in formation, four blue plush nubjuki mascots as rock group, lead mascot center with microphone, flanking mascots with guitars, back mascot on drums, dramatic spotlights, thick smoke, low angle cinematic, high contrast lighting",
+      "seed": 1006,
+      "overrides": {
+        "guidance": 7.3
+      }
+    }
+  ]
+}

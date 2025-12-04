@@ -1,0 +1,33 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 7.0,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "01a",
+      "prompt": "wide concert stage at night, four nubjuki mascots as rock band, center nubjuki with microphone and guitar, left nubjuki on bass, right nubjuki on guitar, back nubjuki on drums, dramatic white spotlights from above, heavy smoke, low angle wide shot, static camera, moody anticipation",
+      "seed": 1001
+    },
+    {
+      "keyframe": "01b",
+      "prompt": "dark concert stage wide shot, nubjuki rock band in formation, lead singer nubjuki center stage with guitar, bassist nubjuki stage left, guitarist nubjuki stage right, drummer nubjuki elevated back, red and orange spotlights, smoke haze, low angle, cinematic",
+      "seed": 1002
+    },
+    {
+      "keyframe": "01c",
+      "prompt": "concert stage at night, four nubjuki in KAIST sweaters as band, center vocalist with guitar under dramatic spotlight, flanked by guitarist and bassist nubjuki, drummer in shadows behind, thick stage smoke, wide low angle, atmospheric lighting, static camera",
+      "seed": 1003
+    },
+    {
+      "keyframe": "01d",
+      "prompt": "wide stage shot, nubjuki rock band ready to perform, lead nubjuki at microphone with electric guitar, two nubjuki guitarists left and right, drummer nubjuki in back, spotlights cutting through smoke, low angle, high contrast dramatic lighting, anticipation energy",
+      "seed": 1004
+    }
+  ]
+}

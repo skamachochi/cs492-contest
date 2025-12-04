@@ -1,0 +1,54 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.4,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "02a",
+      "prompt": "interior of vintage red convertible on desert highway, golden hour sunset, nubjuki mascot driving, blue plush mascot wearing aviator sunglasses and red scarf flowing in wind, paws on steering wheel, warm orange lighting, motion blur background, freedom vibe, locked camera to car interior",
+      "seed": 3001,
+      "overrides": {
+        "guidance": 6.4
+      }
+    },
+    {
+      "keyframe": "02b",
+      "prompt": "nubjuki mascot in red convertible interior, desert highway golden hour, blue plush nubjuki with aviator sunglasses driving, red scarf blowing in wind, paws gripping steering wheel, warm sunset light, highway motion blur behind, camera fixed to dashboard, joyful freedom",
+      "seed": 3002,
+      "overrides": {
+        "guidance": 6.3
+      }
+    },
+    {
+      "keyframe": "02c",
+      "prompt": "vintage red convertible interior shot, golden hour desert road, single nubjuki mascot at wheel with aviator sunglasses, red scarf flowing, blue plush mascot driving confidently, warm orange glow, background rushing past, static camera locked to car, livin easy vibe",
+      "seed": 3003,
+      "overrides": {
+        "guidance": 6.5
+      }
+    },
+    {
+      "keyframe": "02d_wide",
+      "prompt": "wide shot red convertible on open desert highway at golden hour, nubjuki mascot visible driving with sunglasses and scarf, warm sunset light, endless road ahead, motion blur on sides, freedom and adventure, camera tracking with car",
+      "seed": 3004,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "02e_close",
+      "prompt": "close medium shot nubjuki mascot in convertible, blue plush mascot with aviator sunglasses and flowing red scarf, paws on vintage steering wheel, golden hour warm light on face, wind effect, desert highway blurred background, camera stable locked to interior, pure joy",
+      "seed": 3005,
+      "overrides": {
+        "guidance": 6.5
+      }
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import gc
 import json
 import subprocess
 from dataclasses import dataclass, field
@@ -137,7 +138,11 @@ def build_pipeline(
         torch_dtype=torch_dtype,
         variant="fp16" if torch_dtype == torch.float16 else None,
         use_safetensors=True,
-    ).to(device)
+    )
+
+    # Use model CPU offloading for better memory management
+    # This moves models to CPU when not in use, freeing GPU memory
+    pipe.enable_model_cpu_offload(device=device if device != "cuda" else 0)
 
     pipe.enable_vae_slicing()
     pipe.enable_vae_tiling()
@@ -252,6 +257,10 @@ def generate_animation(
         print(
             f"✓ shot {idx:02d} ({spec.name}): {len(frames)} frames at {shot_width}x{shot_height}, steps={shot_steps}, guidance={shot_guidance}"
         )
+
+        # Aggressive memory cleanup between shots
+        del result, frames, gen
+        gc.collect()
         if torch.cuda.is_available() and "cuda" in device:
             torch.cuda.empty_cache()
 

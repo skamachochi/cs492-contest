@@ -1,0 +1,44 @@
+[
+  {
+    "keyframe": 1,
+    "prompt": "dark concert stage at night, dramatic spotlight from above, nubjuki in white KAIST sweater standing center stage, soft shadows, dust particles, cinematic moody lighting",
+    "negative_prompt": "low quality, blurry, distorted, deformed, blurry background, blank background",
+    "seed": 101
+  },
+  {
+    "keyframe": 5,
+    "prompt": "concert stage at night, four nubjuki in KAIST sweaters as rock band, center singer with sunglasses and leather jacket, guitarist with bandana left, drummer back, bassist right, red orange spotlights, smoke, cinematic wide shot",
+    "negative_prompt": "low quality, blurry, distorted, deformed, blurry background, blank background",
+    "seed": 105
+  },
+  {
+    "keyframe": 7,
+    "prompt": "vintage red convertible interior, desert highway, golden hour sunset, nubjuki in KAIST sweater with aviator sunglasses and red scarf, paws on steering wheel, motion blur background, warm lighting, cinematic road trip",
+    "negative_prompt": "low quality, blurry, distorted, deformed, blurry background, blank background",
+    "seed": 107
+  },
+  {
+    "keyframe": 10,
+    "prompt": "cracked desert highway at night, glowing lava through cracks, ominous red sky, flames on horizon, red convertible driving forward, nubjuki in KAIST sweater with sunglasses, unfazed expression, apocalyptic atmosphere, cinematic dramatic hellfire",
+    "negative_prompt": "low quality, blurry, distorted, deformed, blurry background, blank background",
+    "seed": 110
+  },
+  {
+    "keyframe": 14,
+    "prompt": "close-up nubjuki on stage in KAIST sweater, black sunglasses and leather jacket, singing into vintage microphone, mouth open, passionate expression, red orange backlighting, lens flare, smoke, rock concert, cinematic portrait",
+    "negative_prompt": "low quality, blurry, distorted, deformed, blurry background, blank background",
+    "seed": 114
+  },
+  {
+    "keyframe": 15,
+    "prompt": "nubjuki in KAIST sweater playing electric guitar on stage, red bandana, shredding guitar solo, dynamic pose, sparks from strings, orange red stage lighting, smoke, low angle, rock star energy, cinematic",
+    "negative_prompt": "low quality, blurry, distorted, deformed, blurry background, blank background",
+    "seed": 115
+  },
+  {
+    "keyframe": 22,
+    "prompt": "peaceful KAIST campus at dawn, soft morning light, nubjuki in KAIST sweater sitting on wooden bench, serene expression, gentle sunlight, cherry blossom petals falling, calm atmosphere, cinematic soft focus",
+    "negative_prompt": "low quality, blurry, distorted, deformed, blurry background, blank background",
+    "seed": 122
+  }
+]
