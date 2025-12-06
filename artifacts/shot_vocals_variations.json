@@ -1,0 +1,55 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, multiple characters, dancing, jumping",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.4,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "vocal_a_medium",
+      "prompt": "medium shot single nubjuki mascot singing into vintage microphone, blue plush mascot at mic stand, simple dark stage background, spotlight on character, rock vocalist pose, stable centered framing",
+      "seed": 16001,
+      "overrides": {
+        "guidance": 6.3
+      }
+    },
+    {
+      "keyframe": "vocal_b_profile",
+      "prompt": "profile view single nubjuki mascot singing into microphone, blue plush character side angle, dark background with warm spotlight, vintage chrome mic, passionate singing, medium shot",
+      "seed": 16002,
+      "overrides": {
+        "guidance": 6.4
+      }
+    },
+    {
+      "keyframe": "vocal_c_closeish",
+      "prompt": "single nubjuki mascot face close to microphone, blue plush mascot singing passionately, chrome vintage microphone, dramatic spotlight, dark stage background, upper body visible, emotional performance",
+      "seed": 16003,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "vocal_d_backlit",
+      "prompt": "single nubjuki mascot singing into microphone, blue plush character backlit by bright stage light, silhouette edge lighting, dramatic rim light, rock concert atmosphere, medium shot",
+      "seed": 16004,
+      "overrides": {
+        "guidance": 6.4
+      }
+    },
+    {
+      "keyframe": "vocal_e_lowangle",
+      "prompt": "low angle shot single nubjuki mascot at microphone, blue plush mascot looking heroic, mic stand visible, dramatic upward perspective, stage lights above, powerful vocalist moment, rock star energy",
+      "seed": 16005,
+      "overrides": {
+        "guidance": 6.5,
+        "frames": 18
+      }
+    }
+  ]
+}

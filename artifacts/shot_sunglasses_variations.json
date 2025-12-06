@@ -1,0 +1,55 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, multiple characters",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.4,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "sun_a_medium",
+      "prompt": "medium shot single nubjuki mascot wearing cool aviator sunglasses, blue plush mascot looking confident, soft natural lighting, simple clean background, slight head movement, relaxed cool vibe, centered composition",
+      "seed": 11001,
+      "overrides": {
+        "guidance": 6.3
+      }
+    },
+    {
+      "keyframe": "sun_b_portrait",
+      "prompt": "portrait shot nubjuki mascot with stylish sunglasses, single blue plush character, warm golden hour lighting on face, shallow depth of field background, gentle breeze effect, cool confident expression, stable centered framing",
+      "seed": 11002,
+      "overrides": {
+        "guidance": 6.4
+      }
+    },
+    {
+      "keyframe": "sun_c_vibing",
+      "prompt": "nubjuki mascot chilling with sunglasses on, single blue plush mascot, slight swaying movement, warm summery lighting, soft bokeh background, carefree attitude, living easy vibe, medium close shot",
+      "seed": 11003,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "sun_d_headbob",
+      "prompt": "single nubjuki mascot wearing dark sunglasses, blue plush character nodding to music, upper body visible, warm lighting, simple background, cool and confident, rock star attitude, stable medium shot",
+      "seed": 11004,
+      "overrides": {
+        "guidance": 6.4
+      }
+    },
+    {
+      "keyframe": "sun_e_breeze",
+      "prompt": "nubjuki mascot portrait with aviator sunglasses, single blue plush character, gentle wind effect, golden warm light, soft out of focus background, relaxed cool expression, livin free energy, medium framing",
+      "seed": 11005,
+      "overrides": {
+        "guidance": 6.5,
+        "frames": 18
+      }
+    }
+  ]
+}

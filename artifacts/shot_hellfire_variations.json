@@ -1,0 +1,58 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.4,
+    "frames": 18,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "hell_a_flames",
+      "prompt": "wall of flames and fire, hellish inferno, orange and red flames dancing, intense heat distortion, highway to hell aesthetic, no characters, pure fire environment, dramatic lighting",
+      "seed": 14001,
+      "overrides": {
+        "guidance": 6.2,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "hell_b_lava",
+      "prompt": "volcanic hellscape with flowing lava rivers, molten rock, orange glow, apocalyptic environment, fire and brimstone, dramatic hell imagery, wide cinematic shot, no characters",
+      "seed": 14002,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "hell_c_gates",
+      "prompt": "massive iron gates engulfed in flames, gates of hell, dramatic fire backdrop, ominous entrance, orange and red inferno, epic scale, cinematic wide shot, no characters",
+      "seed": 14003,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "hell_d_road",
+      "prompt": "highway road through flames and fire, burning landscape on both sides, road leading into inferno, orange sky, apocalyptic scene, highway to hell literal, cinematic POV, no characters",
+      "seed": 14004,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 22
+      }
+    },
+    {
+      "keyframe": "hell_e_sky",
+      "prompt": "fiery apocalyptic sky with swirling flames and smoke, dramatic orange and red clouds, hellish atmosphere, burning heavens, cinematic skyscape, intense dramatic lighting, no characters",
+      "seed": 14005,
+      "overrides": {
+        "guidance": 6.2,
+        "frames": 20
+      }
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, multiple characters",
+  "defaults": {
+    "width": 1024,
+    "height": 1024,
+    "steps": 35,
+    "guidance": 6.3,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "01b_band_stage",
+      "prompt": "nubjuki mascot rock band on dark concert stage, stable composition, wide shot formation, lead singer nubjuki mascot center with guitar, bassist nubjuki mascot stage left, guitarist nubjuki mascot stage right, drummer nubjuki mascot elevated back, consistent blue plush appearance, red and orange spotlights, smoke haze, low angle, static locked camera",
+      "seed": 2001,
+      "overrides": { "guidance": 6.3, "frames": 16 }
+    },
+    {
+      "keyframe": "02d_convertible_wide",
+      "prompt": "wide shot red convertible on open desert highway at golden hour, nubjuki mascot visible driving with sunglasses and scarf, warm sunset light, endless road ahead, motion blur on sides, freedom and adventure, camera tracking with car",
+      "seed": 3004,
+      "overrides": { "guidance": 6.3, "frames": 18 }
+    },
+    {
+      "keyframe": "04a_pov_endless",
+      "prompt": "POV from moving car on endless desert highway, straight road stretching to horizon, vanishing point perspective, golden hour sunset light, motion blur on sides, empty highway, open road ahead, cinematic travel shot, locked camera to vehicle",
+      "seed": 5001,
+      "overrides": { "guidance": 6.3, "frames": 20 }
+    },
+    {
+      "keyframe": "04b_pov_day",
+      "prompt": "first person view from convertible driving on desert highway, infinite straight road to horizon, bright daylight, clear sky, motion blur edges, empty road, vanishing point, camera locked to car, steady forward motion",
+      "seed": 5002,
+      "overrides": { "guidance": 6.4, "frames": 22 }
+    },
+    {
+      "keyframe": "04c_pov_sunset",
+      "prompt": "POV shot from moving vehicle on desert highway at sunset, endless road ahead, warm orange light, horizon vanishing point, motion blur on road sides, empty highway stretching forever, locked camera, cinematic",
+      "seed": 5003,
+      "overrides": { "guidance": 6.2, "frames": 20 }
+    },
+    {
+      "keyframe": "04d_pov_simple",
+      "prompt": "view from car driving on straight desert highway, road extending to distant horizon, motion blur, empty highway, open landscape, forward perspective, locked camera to vehicle, steady shot",
+      "seed": 5004,
+      "overrides": { "guidance": 6.5, "frames": 18 }
+    },
+    {
+      "keyframe": "04e_pov_atmospheric",
+      "prompt": "POV driving shot endless desert highway, straight road to vanishing point, heat shimmer effect, golden light, motion blur sides, empty road ahead, cinematic perspective, locked camera, one way journey",
+      "seed": 5005,
+      "overrides": { "guidance": 6.3, "frames": 20 }
+    },
+    {
+      "keyframe": "06a_speedometer",
+      "prompt": "close-up vintage car speedometer maxed out at high speed, needle at maximum, classic dashboard, motion blur through windshield behind, warm sunlight, racing speed, locked camera to dashboard, dynamic shot",
+      "seed": 6001,
+      "overrides": { "guidance": 6.3, "frames": 20 }
+    },
+    {
+      "keyframe": "06b_dashboard_wide",
+      "prompt": "wide shot vintage convertible dashboard at high speed, speedometer showing maximum speed, steering wheel visible, desert highway motion blur through windshield, golden hour light, locked camera, speed vibe",
+      "seed": 6002,
+      "overrides": { "guidance": 6.4, "frames": 20 }
+    },
+    {
+      "keyframe": "06d_dashboard_angle",
+      "prompt": "angled shot vintage car dashboard with speedometer maxed out, steering wheel edge visible, highway rushing past windshield, motion blur, warm lighting, locked camera to interior, high speed feeling",
+      "seed": 6004,
+      "overrides": { "guidance": 6.5, "frames": 18 }
+    },
+    {
+      "keyframe": "07a_hellfire_wide",
+      "prompt": "wide shot red convertible on cracked desert highway at night, glowing orange lava visible through road cracks, ominous red sky, distant flames on horizon, nubjuki mascot visible driving, apocalyptic atmosphere, dramatic lighting, hellfire aesthetic, tracking camera following car",
+      "seed": 8001,
+      "overrides": { "guidance": 6.2, "frames": 22 }
+    },
+    {
+      "keyframe": "07c_hell_road",
+      "prompt": "wide angle cracked desert highway night scene, vintage red convertible driving forward, glowing lava through road cracks, red sky with distant flames, nubjuki mascot driving unfazed, hellfire atmosphere, apocalyptic lighting, tracking shot following vehicle",
+      "seed": 8003,
+      "overrides": { "guidance": 6.4, "frames": 20 }
+    },
+    {
+      "keyframe": "09f_drums_wide",
+      "prompt": "wide shot concert stage with drum kit, nubjuki mascot near drums, blue plush mascot on stage, drum set visible, orange and red stage lights, heavy smoke, static locked camera, rock atmosphere, stable composition",
+      "seed": 7006,
+      "overrides": { "guidance": 6.2, "frames": 22 }
+    },
+    {
+      "keyframe": "09h_drums_fire",
+      "prompt": "drum kit on concert stage with dramatic lighting, orange and red spotlights, heavy smoke, rock concert atmosphere, static camera, cinematic shot",
+      "seed": 7008,
+      "overrides": { "guidance": 6.4, "frames": 20 }
+    },
+    {
+      "keyframe": "10a_cliff_finale",
+      "prompt": "wide shot red convertible parked on cliff edge at sunset, burning landscape below, nubjuki mascot visible standing near car, golden and orange hellfire glow, dramatic sky, epic hero shot, static locked camera, triumphant atmosphere",
+      "seed": 10001,
+      "overrides": { "guidance": 6.2, "frames": 22 }
+    },
+    {
+      "keyframe": "sun_d_headbob",
+      "prompt": "single nubjuki mascot wearing dark sunglasses, blue plush character nodding to music, upper body visible, warm lighting, simple background, cool and confident, rock star attitude, stable medium shot",
+      "seed": 11004,
+      "overrides": { "guidance": 6.4, "frames": 16 }
+    },
+    {
+      "keyframe": "hell_a_flames",
+      "prompt": "wall of flames and fire, hellish inferno, orange and red flames dancing, intense heat distortion, highway to hell aesthetic, no characters, pure fire environment, dramatic lighting",
+      "seed": 14001,
+      "overrides": { "guidance": 6.2, "frames": 20 }
+    },
+    {
+      "keyframe": "hell_b_lava",
+      "prompt": "volcanic hellscape with flowing lava rivers, molten rock, orange glow, apocalyptic environment, fire and brimstone, dramatic hell imagery, wide cinematic shot, no characters",
+      "seed": 14002,
+      "overrides": { "guidance": 6.3, "frames": 20 }
+    },
+    {
+      "keyframe": "hell_c_gates",
+      "prompt": "massive iron gates engulfed in flames, gates of hell, dramatic fire backdrop, ominous entrance, orange and red inferno, epic scale, cinematic wide shot, no characters",
+      "seed": 14003,
+      "overrides": { "guidance": 6.4, "frames": 18 }
+    },
+    {
+      "keyframe": "hell_d_road",
+      "prompt": "highway road through flames and fire, burning landscape on both sides, road leading into inferno, orange sky, apocalyptic scene, highway to hell literal, cinematic POV, no characters",
+      "seed": 14004,
+      "overrides": { "guidance": 6.3, "frames": 22 }
+    },
+    {
+      "keyframe": "hell_e_sky",
+      "prompt": "fiery apocalyptic sky with swirling flames and smoke, dramatic orange and red clouds, hellish atmosphere, burning heavens, cinematic skyscape, intense dramatic lighting, no characters",
+      "seed": 14005,
+      "overrides": { "guidance": 6.2, "frames": 20 }
+    },
+    {
+      "keyframe": "speed_a_wheels",
+      "prompt": "close up spinning car wheel on asphalt, rubber tire rotating fast, motion blur, speed energy, road rushing beneath, chrome hubcap, intense movement, no characters",
+      "seed": 15001,
+      "overrides": { "guidance": 6.2, "frames": 20 }
+    },
+    {
+      "keyframe": "speed_b_lines",
+      "prompt": "abstract speed lines rushing past camera, tunnel of motion blur, orange and yellow streaks, hyperspeed effect, pure velocity energy, dynamic movement, no characters",
+      "seed": 15002,
+      "overrides": { "guidance": 6.2, "frames": 20 }
+    },
+    {
+      "keyframe": "speed_c_asphalt",
+      "prompt": "extreme close up asphalt road surface rushing past at high speed, road texture blur, white lane markings streaking, ground level POV, intense speed feeling, no characters",
+      "seed": 15003,
+      "overrides": { "guidance": 6.3, "frames": 22 }
+    },
+    {
+      "keyframe": "speed_d_exhaust",
+      "prompt": "car exhaust pipes with flames shooting out, muscle car rear detail, fire from exhaust, chrome pipes, powerful engine energy, close up detail shot, no characters",
+      "seed": 15004,
+      "overrides": { "guidance": 6.4, "frames": 18 }
+    },
+    {
+      "keyframe": "speed_e_tunnel",
+      "prompt": "racing through tunnel with lights streaking past, tunnel vision speed effect, orange lighting blur, high velocity POV, hypnotic motion, highway tunnel rush, no characters",
+      "seed": 15005,
+      "overrides": { "guidance": 6.3, "frames": 20 }
+    },
+    {
+      "keyframe": "stage_a_spotlights",
+      "prompt": "concert stage spotlights beaming through smoke and haze, dramatic light rays, rock concert atmosphere, red and orange lighting, volumetric light beams, no characters",
+      "seed": 18001,
+      "overrides": { "guidance": 6.3, "frames": 20 }
+    },
+    {
+      "keyframe": "stage_b_strobes",
+      "prompt": "rock concert strobe lights flashing, dramatic stage lighting effects, smoke and haze, pulsing light energy, concert atmosphere, no characters",
+      "seed": 18002,
+      "overrides": { "guidance": 6.2, "frames": 18 }
+    },
+    {
+      "keyframe": "stage_c_smoke",
+      "prompt": "stage fog and smoke swirling in colored spotlights, atmospheric concert haze, red and orange light through fog, dramatic mood, rock concert ambiance, no characters",
+      "seed": 18003,
+      "overrides": { "guidance": 6.3, "frames": 20 }
+    },
+    {
+      "keyframe": "stage_d_amps",
+      "prompt": "wall of guitar amplifiers and speaker cabinets on stage, Marshall amp stack, dramatic backlighting, rock concert equipment, powerful sound aesthetic, no characters",
+      "seed": 18004,
+      "overrides": { "guidance": 6.4, "frames": 18 }
+    },
+    {
+      "keyframe": "stage_e_crowd",
+      "prompt": "silhouettes of concert crowd with raised hands, backlit by bright stage lights, rock concert audience shapes, dramatic rim lighting, anonymous crowd energy, no faces visible",
+      "seed": 18005,
+      "overrides": { "guidance": 6.3, "frames": 20 }
+    },
+    {
+      "keyframe": "car_a_front_low",
+      "prompt": "low angle front view red vintage convertible driving on highway, classic muscle car approaching camera, dramatic perspective, sunset lighting, motion blur road, no driver visible",
+      "seed": 19001,
+      "overrides": { "guidance": 6.3, "frames": 20 }
+    },
+    {
+      "keyframe": "car_c_side_tracking",
+      "prompt": "side tracking shot red vintage convertible on desert highway, parallel camera movement, classic car profile, wheels spinning, golden hour light, cinematic motion, no driver visible",
+      "seed": 19003,
+      "overrides": { "guidance": 6.3, "frames": 22 }
+    },
+    {
+      "keyframe": "car_d_hero_angle",
+      "prompt": "dramatic three quarter angle red convertible on open road, hero car shot, low wide perspective, sunset sky behind, classic muscle car beauty shot, no driver visible",
+      "seed": 19004,
+      "overrides": { "guidance": 6.4, "frames": 20 }
+    },
+    {
+      "keyframe": "car_e_reflection",
+      "prompt": "red vintage convertible with sunset reflecting in chrome and paint, dramatic lighting on car surface, beautiful reflections, classic car detail, golden hour glow, no driver visible",
+      "seed": 19005,
+      "overrides": { "guidance": 6.3, "frames": 18 }
+    },
+    {
+      "keyframe": "sky_a_sunset_fire",
+      "prompt": "dramatic fiery sunset sky with orange and red clouds, burning sky aesthetic, apocalyptic sunset, dramatic cloud formations, intense warm colors, timelapse feeling",
+      "seed": 20001,
+      "overrides": { "guidance": 6.2, "frames": 20 }
+    },
+    {
+      "keyframe": "sky_b_storm",
+      "prompt": "dark dramatic storm clouds gathering, ominous sky, lightning in distance, threatening atmosphere, dark purple and gray clouds, epic weather",
+      "seed": 20002,
+      "overrides": { "guidance": 6.3, "frames": 20 }
+    },
+    {
+      "keyframe": "sky_c_golden",
+      "prompt": "beautiful golden hour sky with warm clouds, peaceful sunset colors, orange and pink gradient, dreamy atmosphere, cinematic sky",
+      "seed": 20003,
+      "overrides": { "guidance": 6.2, "frames": 20 }
+    },
+    {
+      "keyframe": "sky_d_blood_red",
+      "prompt": "blood red dramatic sky, intense crimson clouds, apocalyptic atmosphere, hell in the sky, deep red sunset, ominous and beautiful",
+      "seed": 20004,
+      "overrides": { "guidance": 6.3, "frames": 20 }
+    },
+    {
+      "keyframe": "sky_e_clouds_moving",
+      "prompt": "dramatic clouds moving across sunset sky, timelapse cloud movement, orange and purple sky, dynamic atmosphere, epic cloud formations",
+      "seed": 20005,
+      "overrides": { "guidance": 6.2, "frames": 22 }
+    },
+    {
+      "keyframe": "campus_b_skip",
+      "prompt": "nubjuki mascot skipping joyfully on college campus lawn, single blue plush character frolicking, sunny day, green grass field, brick university buildings behind, happy carefree energy, medium wide shot",
+      "seed": 12002,
+      "overrides": { "guidance": 6.4, "frames": 18 }
+    },
+    {
+      "keyframe": "guitar_c_headbang",
+      "prompt": "nubjuki mascot headbanging with guitar, single blue plush character rocking out, electric guitar, dramatic concert lighting, stage smoke, pure rock energy, medium shot, wild performance",
+      "seed": 13003,
+      "overrides": { "guidance": 6.3, "frames": 18 }
+    },
+    {
+      "keyframe": "guitar_e_lowangle",
+      "prompt": "low angle shot nubjuki mascot playing electric guitar, single blue plush character towering heroically, dramatic upward perspective, stage lights above, powerful rock performance, epic framing",
+      "seed": 13005,
+      "overrides": { "guidance": 6.5, "frames": 18 }
+    },
+    {
+      "keyframe": "vocal_a_medium",
+      "prompt": "medium shot single nubjuki mascot singing into vintage microphone, blue plush mascot at mic stand, simple dark stage background, spotlight on character, rock vocalist pose, stable centered framing",
+      "seed": 16001,
+      "overrides": { "guidance": 6.3, "frames": 16 }
+    },
+    {
+      "keyframe": "vocal_e_lowangle",
+      "prompt": "low angle shot single nubjuki mascot at microphone, blue plush mascot looking heroic, mic stand visible, dramatic upward perspective, stage lights above, powerful vocalist moment, rock star energy",
+      "seed": 16005,
+      "overrides": { "guidance": 6.5, "frames": 18 }
+    },
+    {
+      "keyframe": "inst_a_guitar_fret",
+      "prompt": "extreme close up electric guitar fretboard with thin blue plushy arm pressing strings, blue plush hand on guitar neck, fingers on frets, dramatic lighting, rock performance detail shot, no face visible",
+      "seed": 17001,
+      "overrides": { "guidance": 6.3, "frames": 18 }
+    },
+    {
+      "keyframe": "inst_b_guitar_strum",
+      "prompt": "close up electric guitar body with thin blue plushy arm strumming, blue plush hand picking strings, guitar pickups visible, dramatic stage lighting, rock energy, detail shot, no face visible",
+      "seed": 17002,
+      "overrides": { "guidance": 6.4, "frames": 16 }
+    },
+    {
+      "keyframe": "inst_c_drumstick",
+      "prompt": "close up drum kit with thin blue plushy arms holding drumsticks, blue plush hands hitting snare drum, cymbal edge visible, dramatic lighting, rock drummer energy, detail shot, no face visible",
+      "seed": 17003,
+      "overrides": { "guidance": 6.3, "frames": 18 }
+    },
+    {
+      "keyframe": "drive_f_overhead",
+      "prompt": "overhead aerial view single nubjuki mascot in red convertible on desert highway, blue plush character visible from above, bird eye perspective, endless straight road, dramatic composition",
+      "seed": 21006,
+      "overrides": { "guidance": 6.3, "frames": 18 }
+    },
+    {
+      "keyframe": "drive_g_psychedelic",
+      "prompt": "dashboard POV shot with single nubjuki mascot driving, blue plush character hands on steering wheel, road visible through windshield, interior view, sunset reflecting on glass, driving perspective",
+      "seed": 21007,
+      "overrides": { "guidance": 6.4, "frames": 18 }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, merging, fusing, three characters, four characters, crowd",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.4,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "date_a_holding_hands",
+      "prompt": "wide shot two nubjuki mascots holding hands walking together, pair of blue plush mascots on a date, one with bow accessory, romantic sunset lighting, park setting, cute couple moment, stable composition, locked camera",
+      "seed": 22001,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "date_b_bench",
+      "prompt": "two nubjuki mascots sitting together on park bench, pair of blue plush mascots close together, one with pink bow, warm golden hour lighting, romantic atmosphere, wide shot, stable framing, cute date moment",
+      "seed": 22002,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 16
+      }
+    },
+    {
+      "keyframe": "date_c_sunset_silhouette",
+      "prompt": "silhouette of two nubjuki mascots holding hands against sunset sky, pair of blue plush mascots in love, romantic backlit scene, wide shot, orange and pink sky, beautiful couple moment, stable composition",
+      "seed": 22003,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "date_d_walking_wide",
+      "prompt": "wide shot two nubjuki mascots walking side by side on path, pair of blue plush mascots together, one slightly smaller with bow, sunny day, park or campus setting, happy couple vibes, tracking shot",
+      "seed": 22004,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "date_e_convertible",
+      "prompt": "wide shot two nubjuki mascots in red convertible together, pair of blue plush mascots on road trip date, one driving one passenger, sunset highway, romantic adventure, freedom vibes, tracking camera",
+      "seed": 22005,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    }
+  ]
+}

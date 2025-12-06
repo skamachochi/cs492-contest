@@ -1,0 +1,56 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, multiple heads, disfigured, mutated, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, full body, face visible",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.4,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "inst_a_guitar_fret",
+      "prompt": "extreme close up electric guitar fretboard with thin blue plushy arm pressing strings, blue plush hand on guitar neck, fingers on frets, dramatic lighting, rock performance detail shot, no face visible",
+      "seed": 17001,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "inst_b_guitar_strum",
+      "prompt": "close up electric guitar body with thin blue plushy arm strumming, blue plush hand picking strings, guitar pickups visible, dramatic stage lighting, rock energy, detail shot, no face visible",
+      "seed": 17002,
+      "overrides": {
+        "guidance": 6.4
+      }
+    },
+    {
+      "keyframe": "inst_c_drumstick",
+      "prompt": "close up drum kit with thin blue plushy arms holding drumsticks, blue plush hands hitting snare drum, cymbal edge visible, dramatic lighting, rock drummer energy, detail shot, no face visible",
+      "seed": 17003,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "inst_d_bass",
+      "prompt": "close up bass guitar with thin blue plushy arm playing, blue plush fingers on thick bass strings, bass guitar body visible, warm stage lighting, groove energy, detail shot, no face visible",
+      "seed": 17004,
+      "overrides": {
+        "guidance": 6.4
+      }
+    },
+    {
+      "keyframe": "inst_e_keyboard",
+      "prompt": "close up piano keyboard with thin blue plushy arms on keys, blue plush hands pressing piano keys, black and white keys, dramatic lighting, musical performance detail, no face visible",
+      "seed": 17005,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    }
+  ]
+}

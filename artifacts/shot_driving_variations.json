@@ -1,0 +1,79 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, multiple characters, passengers",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.3,
+    "frames": 18,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "drive_a_sunset_wide",
+      "prompt": "wide shot single nubjuki mascot driving red convertible on desert highway, blue plush character at wheel, golden sunset behind, endless road ahead, freedom vibes, cinematic tracking shot",
+      "seed": 21001,
+      "overrides": {
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "drive_b_night_neon",
+      "prompt": "wide shot single nubjuki mascot driving red convertible at night, blue plush character driving, neon city lights reflecting on car, night drive aesthetic, purple and blue lighting, cinematic",
+      "seed": 21002,
+      "overrides": {
+        "guidance": 6.4
+      }
+    },
+    {
+      "keyframe": "drive_c_from_behind",
+      "prompt": "rear view single nubjuki mascot driving red convertible down highway, blue plush character seen from behind, open road ahead, sunset sky, wind in the drive, following shot",
+      "seed": 21003,
+      "overrides": {
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "drive_d_morning",
+      "prompt": "wide shot single nubjuki mascot driving red convertible on coastal road, blue plush character at wheel, morning golden light, ocean visible, fresh start energy, beautiful scenic drive",
+      "seed": 21004,
+      "overrides": {
+        "guidance": 6.3
+      }
+    },
+    {
+      "keyframe": "drive_e_fire_road",
+      "prompt": "wide shot single nubjuki mascot driving red convertible through fiery landscape, blue plush character driving towards flames, burning roadside, hell aesthetic, dramatic orange glow, epic shot",
+      "seed": 21005,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "drive_f_overhead",
+      "prompt": "overhead aerial view single nubjuki mascot in red convertible on desert highway, blue plush character visible from above, bird eye perspective, endless straight road, dramatic composition",
+      "seed": 21006,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "drive_g_dashboard_pov",
+      "prompt": "dashboard POV shot with single nubjuki mascot driving, blue plush character hands on steering wheel, road visible through windshield, interior view, sunset reflecting on glass, driving perspective",
+      "seed": 21007,
+      "overrides": {
+        "guidance": 6.4
+      }
+    },
+    {
+      "keyframe": "drive_h_dust_trail",
+      "prompt": "wide shot single nubjuki mascot driving red convertible kicking up dust, blue plush character on dirt road, dust cloud behind car, desert setting, action energy, dramatic trailing shot",
+      "seed": 21008,
+      "overrides": {
+        "frames": 20
+      }
+    }
+  ]
+}

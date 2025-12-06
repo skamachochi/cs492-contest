@@ -1,0 +1,57 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, multiple characters",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.4,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "guitar_a_solo",
+      "prompt": "nubjuki mascot shredding electric guitar, single blue plush character playing guitar solo, dramatic stage lighting, spotlight beam, rock concert energy, medium shot, intense performance moment",
+      "seed": 13001,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "guitar_b_closeup",
+      "prompt": "close up nubjuki mascot with electric guitar, single blue plush mascot fingers on fretboard, dramatic red and orange lighting, rock performance, guitar hero moment, focused framing on upper body and guitar",
+      "seed": 13002,
+      "overrides": {
+        "guidance": 6.4
+      }
+    },
+    {
+      "keyframe": "guitar_c_headbang",
+      "prompt": "nubjuki mascot headbanging with guitar, single blue plush character rocking out, electric guitar, dramatic concert lighting, stage smoke, pure rock energy, medium shot, wild performance",
+      "seed": 13003,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "guitar_d_silhouette",
+      "prompt": "silhouette of nubjuki mascot with guitar against bright orange backlight, single blue plush character iconic rock pose, dramatic rim lighting, concert stage, epic guitar hero moment, wide shot",
+      "seed": 13004,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "guitar_e_lowangle",
+      "prompt": "low angle shot nubjuki mascot playing electric guitar, single blue plush character towering heroically, dramatic upward perspective, stage lights above, powerful rock performance, epic framing",
+      "seed": 13005,
+      "overrides": {
+        "guidance": 6.5,
+        "frames": 18
+      }
+    }
+  ]
+}

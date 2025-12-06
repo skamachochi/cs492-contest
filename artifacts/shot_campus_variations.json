@@ -1,0 +1,57 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, multiple characters, crowd",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.4,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "campus_a_walk",
+      "prompt": "single nubjuki mascot walking across sunny college campus quad, blue plush mascot strolling happily, green grass and trees, university buildings in background, warm daylight, carefree student vibes, wide shot tracking",
+      "seed": 12001,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "campus_b_skip",
+      "prompt": "nubjuki mascot skipping joyfully on college campus lawn, single blue plush character frolicking, sunny day, green grass field, brick university buildings behind, happy carefree energy, medium wide shot",
+      "seed": 12002,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "campus_c_bench",
+      "prompt": "nubjuki mascot relaxing on campus bench, single blue plush character sitting casually, college quad setting, trees and buildings background, dappled sunlight, peaceful student life moment, medium shot",
+      "seed": 12003,
+      "overrides": {
+        "guidance": 6.3
+      }
+    },
+    {
+      "keyframe": "campus_d_spin",
+      "prompt": "single nubjuki mascot spinning happily on green campus lawn, blue plush character twirling with arms out, sunny college setting, grass and trees, joyful freedom, wide angle shot, carefree youth energy",
+      "seed": 12004,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "campus_e_path",
+      "prompt": "nubjuki mascot walking down tree-lined campus path, single blue plush character strolling confidently, autumn leaves, university setting, warm golden sunlight filtering through trees, peaceful easy feeling, tracking medium shot",
+      "seed": 12005,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 18
+      }
+    }
+  ]
+}

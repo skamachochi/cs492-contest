@@ -1,0 +1,49 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, glitch, jpeg artifacts, humans, people, characters, morphing, flickering, unstable",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 20,
+    "guidance": 6.2,
+    "frames": 20,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "sky_a_sunset_fire",
+      "prompt": "dramatic fiery sunset sky with orange and red clouds, burning sky aesthetic, apocalyptic sunset, dramatic cloud formations, intense warm colors, timelapse feeling",
+      "seed": 20001,
+      "overrides": {}
+    },
+    {
+      "keyframe": "sky_b_storm",
+      "prompt": "dark dramatic storm clouds gathering, ominous sky, lightning in distance, threatening atmosphere, dark purple and gray clouds, epic weather",
+      "seed": 20002,
+      "overrides": {
+        "guidance": 6.3
+      }
+    },
+    {
+      "keyframe": "sky_c_golden",
+      "prompt": "beautiful golden hour sky with warm clouds, peaceful sunset colors, orange and pink gradient, dreamy atmosphere, cinematic sky",
+      "seed": 20003,
+      "overrides": {}
+    },
+    {
+      "keyframe": "sky_d_blood_red",
+      "prompt": "blood red dramatic sky, intense crimson clouds, apocalyptic atmosphere, hell in the sky, deep red sunset, ominous and beautiful",
+      "seed": 20004,
+      "overrides": {
+        "guidance": 6.3
+      }
+    },
+    {
+      "keyframe": "sky_e_clouds_moving",
+      "prompt": "dramatic clouds moving across sunset sky, timelapse cloud movement, orange and purple sky, dynamic atmosphere, epic cloud formations",
+      "seed": 20005,
+      "overrides": {
+        "frames": 22
+      }
+    }
+  ]
+}
