@@ -1,0 +1,58 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 35,
+    "guidance": 6.3,
+    "frames": 18,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "speed_a_wheels",
+      "prompt": "close up spinning car wheel on asphalt, rubber tire rotating fast, motion blur, speed energy, road rushing beneath, chrome hubcap, intense movement, no characters",
+      "seed": 15001,
+      "overrides": {
+        "guidance": 6.2,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "speed_b_lines",
+      "prompt": "abstract speed lines rushing past camera, tunnel of motion blur, orange and yellow streaks, hyperspeed effect, pure velocity energy, dynamic movement, no characters",
+      "seed": 15002,
+      "overrides": {
+        "guidance": 6.2,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "speed_c_asphalt",
+      "prompt": "extreme close up asphalt road surface rushing past at high speed, road texture blur, white lane markings streaking, ground level POV, intense speed feeling, no characters",
+      "seed": 15003,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 22
+      }
+    },
+    {
+      "keyframe": "speed_d_exhaust",
+      "prompt": "car exhaust pipes with flames shooting out, muscle car rear detail, fire from exhaust, chrome pipes, powerful engine energy, close up detail shot, no characters",
+      "seed": 15004,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 18
+      }
+    },
+    {
+      "keyframe": "speed_e_tunnel",
+      "prompt": "racing through tunnel with lights streaking past, tunnel vision speed effect, orange lighting blur, high velocity POV, hypnotic motion, highway tunnel rush, no characters",
+      "seed": 15005,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 20
+      }
+    }
+  ]
+}

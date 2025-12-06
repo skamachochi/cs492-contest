@@ -1,0 +1,53 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, glitch, jpeg artifacts, humans, people, characters, faces, morphing, flickering, unstable",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 35,
+    "guidance": 6.3,
+    "frames": 18,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "stage_a_spotlights",
+      "prompt": "concert stage spotlights beaming through smoke and haze, dramatic light rays, rock concert atmosphere, red and orange lighting, volumetric light beams, no characters",
+      "seed": 18001,
+      "overrides": {
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "stage_b_strobes",
+      "prompt": "rock concert strobe lights flashing, dramatic stage lighting effects, smoke and haze, pulsing light energy, concert atmosphere, no characters",
+      "seed": 18002,
+      "overrides": {
+        "guidance": 6.2
+      }
+    },
+    {
+      "keyframe": "stage_c_smoke",
+      "prompt": "stage fog and smoke swirling in colored spotlights, atmospheric concert haze, red and orange light through fog, dramatic mood, rock concert ambiance, no characters",
+      "seed": 18003,
+      "overrides": {
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "stage_d_amps",
+      "prompt": "wall of guitar amplifiers and speaker cabinets on stage, Marshall amp stack, dramatic backlighting, rock concert equipment, powerful sound aesthetic, no characters",
+      "seed": 18004,
+      "overrides": {
+        "guidance": 6.4
+      }
+    },
+    {
+      "keyframe": "stage_e_crowd_silhouette",
+      "prompt": "silhouettes of concert crowd with raised hands, backlit by bright stage lights, rock concert audience shapes, dramatic rim lighting, anonymous crowd energy, no faces visible",
+      "seed": 18005,
+      "overrides": {
+        "frames": 20
+      }
+    }
+  ]
+}

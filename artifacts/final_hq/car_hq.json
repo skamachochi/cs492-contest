@@ -1,0 +1,46 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, glitch, jpeg artifacts, humans, people, faces, morphing, flickering, unstable, changing colors",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 35,
+    "guidance": 6.3,
+    "frames": 18,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "car_a_front_low",
+      "prompt": "low angle front view red vintage convertible driving on highway, classic muscle car approaching camera, dramatic perspective, sunset lighting, motion blur road, no driver visible",
+      "seed": 19001,
+      "overrides": {
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "car_c_side_tracking",
+      "prompt": "side tracking shot red vintage convertible on desert highway, parallel camera movement, classic car profile, wheels spinning, golden hour light, cinematic motion, no driver visible",
+      "seed": 19003,
+      "overrides": {
+        "frames": 22
+      }
+    },
+    {
+      "keyframe": "car_d_hero_angle",
+      "prompt": "dramatic three quarter angle red convertible on open road, hero car shot, low wide perspective, sunset sky behind, classic muscle car beauty shot, no driver visible",
+      "seed": 19004,
+      "overrides": {
+        "guidance": 6.4,
+        "frames": 20
+      }
+    },
+    {
+      "keyframe": "car_e_reflection",
+      "prompt": "red vintage convertible with sunset reflecting in chrome and paint, dramatic lighting on car surface, beautiful reflections, classic car detail, golden hour glow, no driver visible",
+      "seed": 19005,
+      "overrides": {
+        "guidance": 6.3
+      }
+    }
+  ]
+}

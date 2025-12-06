@@ -12,6 +12,7 @@ wheels/
 # Local data and artifacts
 artifacts/*
 !artifacts/*.json
+!artifacts/final_hq/
 data/
 !data/nubjuki_train/
 !data/nubjuki_train/**

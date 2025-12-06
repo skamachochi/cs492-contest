@@ -1,0 +1,21 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, multiple characters",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 35,
+    "guidance": 6.4,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "sun_d_headbob",
+      "prompt": "single nubjuki mascot wearing dark sunglasses, blue plush character nodding to music, upper body visible, warm lighting, simple background, cool and confident, rock star attitude, stable medium shot",
+      "seed": 11004,
+      "overrides": {
+        "guidance": 6.4
+      }
+    }
+  ]
+}

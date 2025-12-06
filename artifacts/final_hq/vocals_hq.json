@@ -1,0 +1,30 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping, multiple characters, dancing, jumping",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 35,
+    "guidance": 6.4,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "vocal_a_medium",
+      "prompt": "medium shot single nubjuki mascot singing into vintage microphone, blue plush mascot at mic stand, simple dark stage background, spotlight on character, rock vocalist pose, stable centered framing",
+      "seed": 16001,
+      "overrides": {
+        "guidance": 6.3
+      }
+    },
+    {
+      "keyframe": "vocal_e_lowangle",
+      "prompt": "low angle shot single nubjuki mascot at microphone, blue plush mascot looking heroic, mic stand visible, dramatic upward perspective, stage lights above, powerful vocalist moment, rock star energy",
+      "seed": 16005,
+      "overrides": {
+        "guidance": 6.5,
+        "frames": 18
+      }
+    }
+  ]
+}

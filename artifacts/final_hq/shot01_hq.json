@@ -1,0 +1,22 @@
+{
+  "negative_prompt": "low quality, blurry, distorted, deformed, extra limbs, extra arms, extra legs, multiple heads, disfigured, mutated, motion blur, ghosting, stretched, melting, glitch, jpeg artifacts, humans, people, human faces, realistic faces, human hands, morphing, changing colors, flickering, unstable, warping",
+  "defaults": {
+    "width": 768,
+    "height": 768,
+    "steps": 35,
+    "guidance": 6.5,
+    "frames": 16,
+    "fps": 8
+  },
+  "keyframes": [
+    {
+      "keyframe": "01b_refined",
+      "prompt": "nubjuki mascot rock band on dark concert stage, stable composition, wide shot formation, lead singer nubjuki mascot center with guitar, bassist nubjuki mascot stage left, guitarist nubjuki mascot stage right, drummer nubjuki mascot elevated back, consistent blue plush appearance, red and orange spotlights, smoke haze, low angle, static locked camera",
+      "seed": 2001,
+      "overrides": {
+        "guidance": 6.3,
+        "frames": 16
+      }
+    }
+  ]
+}
